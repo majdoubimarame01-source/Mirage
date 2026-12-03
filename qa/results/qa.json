@@ -1,0 +1,261 @@
+{
+  "project": "Namib — Compagnon de terrain",
+  "runAt": "2026-12-03T23:24:51.508Z",
+  "flags": [
+    "--smoke",
+    "--functional",
+    "--a11y",
+    "--responsive",
+    "--pwa",
+    "--api"
+  ],
+  "status": "PASS",
+  "totals": {
+    "tests": 40,
+    "passed": 40,
+    "failed": 0,
+    "durationMs": 35
+  },
+  "results": [
+    {
+      "group": "smoke",
+      "name": "Application HTML exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\majdo\\Desktop\\Mirage\\index.html"
+    },
+    {
+      "group": "smoke",
+      "name": "Exactly one inline app script",
+      "status": "PASS",
+      "detail": "found 1"
+    },
+    {
+      "group": "smoke",
+      "name": "Inline JavaScript parses",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "group": "smoke",
+      "name": "HTML IDs are unique",
+      "status": "PASS",
+      "detail": "278 unique IDs"
+    },
+    {
+      "group": "smoke",
+      "name": "French application document and main landmark exist",
+      "status": "PASS",
+      "detail": "lang=fr and main landmark"
+    },
+    {
+      "group": "smoke",
+      "name": "Forest palette and canopy layer are present",
+      "status": "PASS",
+      "detail": "forest theme CSS"
+    },
+    {
+      "group": "functional",
+      "name": "Vigilance loop runs every two seconds",
+      "status": "PASS",
+      "detail": "2-second score refresh"
+    },
+    {
+      "group": "functional",
+      "name": "Demo scenarios call the scenario handler",
+      "status": "PASS",
+      "detail": "demo scenario event wiring"
+    },
+    {
+      "group": "functional",
+      "name": "Camp equipment tiles use native buttons",
+      "status": "PASS",
+      "detail": "six interactive equipment buttons"
+    },
+    {
+      "group": "functional",
+      "name": "Mission checklist combines manual and live camp checks",
+      "status": "PASS",
+      "detail": "pre-departure checklist and live readiness score"
+    },
+    {
+      "group": "functional",
+      "name": "IoT scenarios drive environmental states and black-box events",
+      "status": "PASS",
+      "detail": "snake, storm, power, reset scenarios"
+    },
+    {
+      "group": "functional",
+      "name": "Survival guide covers expedition, venomous animal, IoT, and robot topics",
+      "status": "PASS",
+      "detail": "topic-specific local responses"
+    },
+    {
+      "group": "functional",
+      "name": "Local chat can reach the same-origin server without exposing a key",
+      "status": "PASS",
+      "detail": "optional server-side API key only"
+    },
+    {
+      "group": "functional",
+      "name": "Equipment clicks update the selected detail",
+      "status": "PASS",
+      "detail": "selection and pressed state wiring"
+    },
+    {
+      "group": "functional",
+      "name": "Recommendations change the local simulation",
+      "status": "PASS",
+      "detail": "water and return actions"
+    },
+    {
+      "group": "functional",
+      "name": "Black box export is wired to JSON",
+      "status": "PASS",
+      "detail": "download payload encoding"
+    },
+    {
+      "group": "functional",
+      "name": "SURVIE exposes exactly one action",
+      "status": "PASS",
+      "detail": "single return action"
+    },
+    {
+      "group": "functional",
+      "name": "Theme toggle persists the selected appearance",
+      "status": "PASS",
+      "detail": "light/dark theme control"
+    },
+    {
+      "group": "a11y",
+      "name": "Camp equipment controls have accessible names and state",
+      "status": "PASS",
+      "detail": "six named native controls with aria-pressed"
+    },
+    {
+      "group": "a11y",
+      "name": "Main visual panels have labelled regions",
+      "status": "PASS",
+      "detail": "camp headings and group label"
+    },
+    {
+      "group": "a11y",
+      "name": "Mission checklist and IoT demo announce their state",
+      "status": "PASS",
+      "detail": "live status and labelled controls"
+    },
+    {
+      "group": "a11y",
+      "name": "Keyboard focus styling exists",
+      "status": "PASS",
+      "detail": "visible keyboard focus"
+    },
+    {
+      "group": "a11y",
+      "name": "Reduced-motion preference is respected",
+      "status": "PASS",
+      "detail": "animation and transition reduction"
+    },
+    {
+      "group": "a11y",
+      "name": "Primary control targets remain touch sized",
+      "status": "PASS",
+      "detail": "minimum 58px controls"
+    },
+    {
+      "group": "responsive",
+      "name": "Mobile viewport is configured",
+      "status": "PASS",
+      "detail": "device-width viewport"
+    },
+    {
+      "group": "responsive",
+      "name": "Camp modules collapse to two columns on small screens",
+      "status": "PASS",
+      "detail": "620px breakpoint"
+    },
+    {
+      "group": "responsive",
+      "name": "Page supports narrow phones",
+      "status": "PASS",
+      "detail": "320px body and flexible grid columns"
+    },
+    {
+      "group": "responsive",
+      "name": "Old horizontally scrolling camp diagram is removed",
+      "status": "PASS",
+      "detail": "no fixed-width SVG diagram"
+    },
+    {
+      "group": "pwa",
+      "name": "PWA manifest parses",
+      "status": "PASS",
+      "detail": "valid JSON"
+    },
+    {
+      "group": "pwa",
+      "name": "Manifest uses forest colors",
+      "status": "PASS",
+      "detail": "theme/background color"
+    },
+    {
+      "group": "pwa",
+      "name": "Offline shell includes core files",
+      "status": "PASS",
+      "detail": "index, manifest, icon"
+    },
+    {
+      "group": "pwa",
+      "name": "Service worker cache is versioned for this release",
+      "status": "PASS",
+      "detail": "v9 cache"
+    },
+    {
+      "group": "pwa",
+      "name": "Service worker registration remains enabled",
+      "status": "PASS",
+      "detail": "HTTPS/localhost registration path"
+    },
+    {
+      "group": "api",
+      "name": "Local server source exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\majdo\\Desktop\\Mirage\\server.mjs"
+    },
+    {
+      "group": "api",
+      "name": "Server keeps the API key in its process environment",
+      "status": "PASS",
+      "detail": "no browser key storage"
+    },
+    {
+      "group": "api",
+      "name": "Local server serves the application shell",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "group": "api",
+      "name": "Chat API falls back cleanly when no key is configured",
+      "status": "PASS",
+      "detail": "HTTP 503"
+    },
+    {
+      "group": "api",
+      "name": "Local server does not expose QA or project files",
+      "status": "PASS",
+      "detail": "HTTP 404"
+    },
+    {
+      "group": "api",
+      "name": "Chat API parses Responses output and keeps instructions server-side",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "group": "api",
+      "name": "OpenAI credential is used only in the server upstream header",
+      "status": "PASS",
+      "detail": "server-side bearer header and clean client response"
+    }
+  ]
+}

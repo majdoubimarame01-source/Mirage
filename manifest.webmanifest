@@ -1,0 +1,21 @@
+{
+  "id": "./index.html",
+  "name": "Namib — Compagnon de terrain",
+  "short_name": "Namib terrain",
+  "description": "Orientation, eau, parcours GPS, activité et météo hors connexion.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#edf5ec",
+  "theme_color": "#edf5ec",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

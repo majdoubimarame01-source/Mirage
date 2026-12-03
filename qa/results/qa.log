@@ -1,0 +1,44 @@
+QA PASS · 2026-12-03T23:24:51.508Z
+Flags: --smoke --functional --a11y --responsive --pwa --api
+Résultat: 40/40 PASS · 0 FAIL · 35 ms
+
+PASS [smoke] Application HTML exists — C:\Users\majdo\Desktop\Mirage\index.html
+PASS [smoke] Exactly one inline app script — found 1
+PASS [smoke] Inline JavaScript parses
+PASS [smoke] HTML IDs are unique — 278 unique IDs
+PASS [smoke] French application document and main landmark exist — lang=fr and main landmark
+PASS [smoke] Forest palette and canopy layer are present — forest theme CSS
+PASS [functional] Vigilance loop runs every two seconds — 2-second score refresh
+PASS [functional] Demo scenarios call the scenario handler — demo scenario event wiring
+PASS [functional] Camp equipment tiles use native buttons — six interactive equipment buttons
+PASS [functional] Mission checklist combines manual and live camp checks — pre-departure checklist and live readiness score
+PASS [functional] IoT scenarios drive environmental states and black-box events — snake, storm, power, reset scenarios
+PASS [functional] Survival guide covers expedition, venomous animal, IoT, and robot topics — topic-specific local responses
+PASS [functional] Local chat can reach the same-origin server without exposing a key — optional server-side API key only
+PASS [functional] Equipment clicks update the selected detail — selection and pressed state wiring
+PASS [functional] Recommendations change the local simulation — water and return actions
+PASS [functional] Black box export is wired to JSON — download payload encoding
+PASS [functional] SURVIE exposes exactly one action — single return action
+PASS [functional] Theme toggle persists the selected appearance — light/dark theme control
+PASS [a11y] Camp equipment controls have accessible names and state — six named native controls with aria-pressed
+PASS [a11y] Main visual panels have labelled regions — camp headings and group label
+PASS [a11y] Mission checklist and IoT demo announce their state — live status and labelled controls
+PASS [a11y] Keyboard focus styling exists — visible keyboard focus
+PASS [a11y] Reduced-motion preference is respected — animation and transition reduction
+PASS [a11y] Primary control targets remain touch sized — minimum 58px controls
+PASS [responsive] Mobile viewport is configured — device-width viewport
+PASS [responsive] Camp modules collapse to two columns on small screens — 620px breakpoint
+PASS [responsive] Page supports narrow phones — 320px body and flexible grid columns
+PASS [responsive] Old horizontally scrolling camp diagram is removed — no fixed-width SVG diagram
+PASS [pwa] PWA manifest parses — valid JSON
+PASS [pwa] Manifest uses forest colors — theme/background color
+PASS [pwa] Offline shell includes core files — index, manifest, icon
+PASS [pwa] Service worker cache is versioned for this release — v9 cache
+PASS [pwa] Service worker registration remains enabled — HTTPS/localhost registration path
+PASS [api] Local server source exists — C:\Users\majdo\Desktop\Mirage\server.mjs
+PASS [api] Server keeps the API key in its process environment — no browser key storage
+PASS [api] Local server serves the application shell — HTTP 200
+PASS [api] Chat API falls back cleanly when no key is configured — HTTP 503
+PASS [api] Local server does not expose QA or project files — HTTP 404
+PASS [api] Chat API parses Responses output and keeps instructions server-side — HTTP 200
+PASS [api] OpenAI credential is used only in the server upstream header — server-side bearer header and clean client response
